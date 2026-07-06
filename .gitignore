@@ -72,3 +72,13 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Unreal additional safety ignores
+*.log
+*.tmp
+*.temp
+
+# Crash reports
+Saved/Crashes/
+
+*.DS_Store
